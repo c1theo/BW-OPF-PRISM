@@ -1,0 +1,819 @@
+{
+  "engine": "BW-OPF-PRISM (Canonical 6-Grid IEEE Nonlinear AC-OPF & Conformal SC-ACOPF Benchmark)",
+  "cases": [
+    "case14",
+    "case30",
+    "case39",
+    "case57",
+    "case118",
+    "case300"
+  ],
+  "shock_tiers": [
+    "moderate_shock",
+    "severe_shock"
+  ],
+  "n_tasks_per_solver": 240,
+  "n_cal_tasks": 300,
+  "n_total_runs": 1440,
+  "total_wall_sec": 3184.83,
+  "calibration_summary": {
+    "case14": {
+      "moderate_shock": {
+        "q_mult": 2.93577,
+        "max_dv_lo": 0.0,
+        "max_dv_hi": 0.00276,
+        "max_ds_hi": 0.02553
+      },
+      "severe_shock": {
+        "q_mult": 2.69704,
+        "max_dv_lo": 0.0,
+        "max_dv_hi": 0.00341,
+        "max_ds_hi": 0.04967
+      }
+    },
+    "case30": {
+      "moderate_shock": {
+        "q_mult": 2.88387,
+        "max_dv_lo": 0.0,
+        "max_dv_hi": 0.00226,
+        "max_ds_hi": 0.02331
+      },
+      "severe_shock": {
+        "q_mult": 3.0,
+        "max_dv_lo": 0.0,
+        "max_dv_hi": 0.0034,
+        "max_ds_hi": 0.05879
+      }
+    },
+    "case39": {
+      "moderate_shock": {
+        "q_mult": 3.0,
+        "max_dv_lo": 0.0,
+        "max_dv_hi": 0.00367,
+        "max_ds_hi": 1.46931
+      },
+      "severe_shock": {
+        "q_mult": 2.81614,
+        "max_dv_lo": 0.0,
+        "max_dv_hi": 0.01224,
+        "max_ds_hi": 2.25
+      }
+    },
+    "case57": {
+      "moderate_shock": {
+        "q_mult": 3.0,
+        "max_dv_lo": 0.00945,
+        "max_dv_hi": 0.00322,
+        "max_ds_hi": 0.07449
+      },
+      "severe_shock": {
+        "q_mult": 3.0,
+        "max_dv_lo": 0.02267,
+        "max_dv_hi": 0.00464,
+        "max_ds_hi": 0.11698
+      }
+    },
+    "case118": {
+      "moderate_shock": {
+        "q_mult": 3.0,
+        "max_dv_lo": 0.0,
+        "max_dv_hi": 0.00108,
+        "max_ds_hi": 0.08617
+      },
+      "severe_shock": {
+        "q_mult": 3.0,
+        "max_dv_lo": 0.0,
+        "max_dv_hi": 0.00198,
+        "max_ds_hi": 0.26775
+      }
+    },
+    "case300": {
+      "moderate_shock": {
+        "q_mult": 3.0,
+        "max_dv_lo": 0.02981,
+        "max_dv_hi": 0.01002,
+        "max_ds_hi": 1.77055
+      },
+      "severe_shock": {
+        "q_mult": 3.0,
+        "max_dv_lo": 0.042,
+        "max_dv_hi": 0.02887,
+        "max_ds_hi": 1.77055
+      }
+    }
+  },
+  "macro_6grid": {
+    "BW_OPF_PRISM": {
+      "post_safe_pct": 66.67,
+      "safe_and_ac_pct": 66.67,
+      "ac_feas_1e8_pct": 99.58,
+      "ac_feas_1e6_pct": 99.58,
+      "median_ac_residual": 1.356409498609601e-10,
+      "max_ac_residual": 0.013464551896093191,
+      "mean_total_viol": 0.067891,
+      "p95_total_viol": 0.400199,
+      "mean_cost_prem_pct": 0.311,
+      "median_wall_ms": 3382.82,
+      "mean_wall_ms": 4101.55
+    },
+    "Abl_NoConformalReserve": {
+      "post_safe_pct": 28.75,
+      "safe_and_ac_pct": 28.75,
+      "ac_feas_1e8_pct": 99.58,
+      "ac_feas_1e6_pct": 99.58,
+      "median_ac_residual": 1.0315304166397254e-10,
+      "max_ac_residual": 0.013464551896093191,
+      "mean_total_viol": 0.091156,
+      "p95_total_viol": 0.409406,
+      "mean_cost_prem_pct": 0.0,
+      "median_wall_ms": 3121.64,
+      "mean_wall_ms": 4077.65
+    },
+    "Abl_NoAnalyticHessian": {
+      "post_safe_pct": 65.83,
+      "safe_and_ac_pct": 0.83,
+      "ac_feas_1e8_pct": 0.83,
+      "ac_feas_1e6_pct": 1.25,
+      "median_ac_residual": 0.0012973484680012023,
+      "max_ac_residual": 6.004434280474278,
+      "mean_total_viol": 0.073148,
+      "p95_total_viol": 0.394376,
+      "mean_cost_prem_pct": 1.211,
+      "median_wall_ms": 5873.32,
+      "mean_wall_ms": 6871.04
+    },
+    "DC_OPF_ACProj": {
+      "post_safe_pct": 44.58,
+      "safe_and_ac_pct": 44.58,
+      "ac_feas_1e8_pct": 100.0,
+      "ac_feas_1e6_pct": 100.0,
+      "median_ac_residual": 8.01588857833392e-14,
+      "max_ac_residual": 3.1050727538171996e-12,
+      "mean_total_viol": 0.18874,
+      "p95_total_viol": 0.845923,
+      "mean_cost_prem_pct": 0.716,
+      "median_wall_ms": 124.24,
+      "mean_wall_ms": 220.74
+    },
+    "SLSQP_ACOPF": {
+      "post_safe_pct": 33.33,
+      "safe_and_ac_pct": 28.33,
+      "ac_feas_1e8_pct": 13.33,
+      "ac_feas_1e6_pct": 66.67,
+      "median_ac_residual": 1.9217141099085733e-07,
+      "max_ac_residual": 0.26268839191938687,
+      "mean_total_viol": 0.117593,
+      "p95_total_viol": 0.516112,
+      "mean_cost_prem_pct": 0.065,
+      "median_wall_ms": 1962.98,
+      "mean_wall_ms": 5040.59
+    },
+    "Penalty_LBFGSB": {
+      "post_safe_pct": 48.75,
+      "safe_and_ac_pct": 0.0,
+      "ac_feas_1e8_pct": 0.0,
+      "ac_feas_1e6_pct": 0.0,
+      "median_ac_residual": 0.14335501386915533,
+      "max_ac_residual": 7.8430194699272455,
+      "mean_total_viol": 0.366878,
+      "p95_total_viol": 2.478606,
+      "mean_cost_prem_pct": -3.806,
+      "median_wall_ms": 6395.3,
+      "mean_wall_ms": 7220.05
+    }
+  },
+  "by_tier": {
+    "moderate_shock": {
+      "BW_OPF_PRISM": {
+        "post_safe_pct": 75.0,
+        "safe_and_ac_pct": 75.0,
+        "mean_total_viol": 0.020741,
+        "mean_cost_prem_pct": 0.242
+      },
+      "Abl_NoConformalReserve": {
+        "post_safe_pct": 30.0,
+        "safe_and_ac_pct": 30.0,
+        "mean_total_viol": 0.047282,
+        "mean_cost_prem_pct": 0.0
+      },
+      "Abl_NoAnalyticHessian": {
+        "post_safe_pct": 76.67,
+        "safe_and_ac_pct": 1.67,
+        "mean_total_viol": 0.020437,
+        "mean_cost_prem_pct": 0.57
+      },
+      "DC_OPF_ACProj": {
+        "post_safe_pct": 44.17,
+        "safe_and_ac_pct": 44.17,
+        "mean_total_viol": 0.152742,
+        "mean_cost_prem_pct": 0.715
+      },
+      "SLSQP_ACOPF": {
+        "post_safe_pct": 34.17,
+        "safe_and_ac_pct": 29.17,
+        "mean_total_viol": 0.079253,
+        "mean_cost_prem_pct": 0.066
+      },
+      "Penalty_LBFGSB": {
+        "post_safe_pct": 50.83,
+        "safe_and_ac_pct": 0.0,
+        "mean_total_viol": 0.290232,
+        "mean_cost_prem_pct": -3.694
+      }
+    },
+    "severe_shock": {
+      "BW_OPF_PRISM": {
+        "post_safe_pct": 58.33,
+        "safe_and_ac_pct": 58.33,
+        "mean_total_viol": 0.115041,
+        "mean_cost_prem_pct": 0.381
+      },
+      "Abl_NoConformalReserve": {
+        "post_safe_pct": 27.5,
+        "safe_and_ac_pct": 27.5,
+        "mean_total_viol": 0.135031,
+        "mean_cost_prem_pct": 0.0
+      },
+      "Abl_NoAnalyticHessian": {
+        "post_safe_pct": 55.0,
+        "safe_and_ac_pct": 0.0,
+        "mean_total_viol": 0.12586,
+        "mean_cost_prem_pct": 1.851
+      },
+      "DC_OPF_ACProj": {
+        "post_safe_pct": 45.0,
+        "safe_and_ac_pct": 45.0,
+        "mean_total_viol": 0.224738,
+        "mean_cost_prem_pct": 0.718
+      },
+      "SLSQP_ACOPF": {
+        "post_safe_pct": 32.5,
+        "safe_and_ac_pct": 27.5,
+        "mean_total_viol": 0.155933,
+        "mean_cost_prem_pct": 0.064
+      },
+      "Penalty_LBFGSB": {
+        "post_safe_pct": 46.67,
+        "safe_and_ac_pct": 0.0,
+        "mean_total_viol": 0.443523,
+        "mean_cost_prem_pct": -3.919
+      }
+    }
+  },
+  "by_case": {
+    "case14": {
+      "BW_OPF_PRISM": {
+        "post_safe_pct": 100.0,
+        "safe_and_ac_pct": 100.0,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 1.8519312472431437e-10,
+        "max_ac_residual": 9.789798763315538e-10,
+        "mean_total_viol": 0.0,
+        "p95_total_viol": 0.0,
+        "mean_cost_hr": 7953.75,
+        "mean_cost_prem_pct": 0.013,
+        "median_wall_ms": 2690.17,
+        "mean_wall_ms": 2578.66
+      },
+      "Abl_NoConformalReserve": {
+        "post_safe_pct": 100.0,
+        "safe_and_ac_pct": 100.0,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 1.9463821526732872e-10,
+        "max_ac_residual": 6.154563861549303e-10,
+        "mean_total_viol": 0.0,
+        "p95_total_viol": 0.0,
+        "mean_cost_hr": 7952.67,
+        "mean_cost_prem_pct": 0.0,
+        "median_wall_ms": 2423.03,
+        "mean_wall_ms": 2529.6
+      },
+      "Abl_NoAnalyticHessian": {
+        "post_safe_pct": 100.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.0003779428147356739,
+        "max_ac_residual": 0.0006430357894633421,
+        "mean_total_viol": 0.0,
+        "p95_total_viol": 0.0,
+        "mean_cost_hr": 7953.34,
+        "mean_cost_prem_pct": 0.008,
+        "median_wall_ms": 5890.12,
+        "mean_wall_ms": 6619.03
+      },
+      "DC_OPF_ACProj": {
+        "post_safe_pct": 100.0,
+        "safe_and_ac_pct": 100.0,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 3.2323819166280035e-14,
+        "max_ac_residual": 8.090225457510099e-14,
+        "mean_total_viol": 0.0,
+        "p95_total_viol": 0.0,
+        "mean_cost_hr": 8041.13,
+        "mean_cost_prem_pct": 1.101,
+        "median_wall_ms": 69.36,
+        "mean_wall_ms": 74.7
+      },
+      "SLSQP_ACOPF": {
+        "post_safe_pct": 100.0,
+        "safe_and_ac_pct": 100.0,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 8.247681242481131e-08,
+        "max_ac_residual": 3.5120826744061695e-07,
+        "mean_total_viol": 0.0,
+        "p95_total_viol": 0.0,
+        "mean_cost_hr": 7952.67,
+        "mean_cost_prem_pct": 0.0,
+        "median_wall_ms": 957.12,
+        "mean_wall_ms": 1103.47
+      },
+      "Penalty_LBFGSB": {
+        "post_safe_pct": 100.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.006151085543871624,
+        "max_ac_residual": 0.013028798965147137,
+        "mean_total_viol": 0.0,
+        "p95_total_viol": 0.0,
+        "mean_cost_hr": 8116.32,
+        "mean_cost_prem_pct": 2.129,
+        "median_wall_ms": 7239.42,
+        "mean_wall_ms": 8339.29
+      }
+    },
+    "case30": {
+      "BW_OPF_PRISM": {
+        "post_safe_pct": 87.5,
+        "safe_and_ac_pct": 87.5,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 9.077662579959345e-11,
+        "max_ac_residual": 9.258593440530927e-10,
+        "mean_total_viol": 0.00397,
+        "p95_total_viol": 0.020463,
+        "mean_cost_hr": 571.34,
+        "mean_cost_prem_pct": 0.382,
+        "median_wall_ms": 2186.42,
+        "mean_wall_ms": 2500.93
+      },
+      "Abl_NoConformalReserve": {
+        "post_safe_pct": 52.5,
+        "safe_and_ac_pct": 52.5,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 5.029323034422273e-10,
+        "max_ac_residual": 9.841648884734155e-10,
+        "mean_total_viol": 0.00176,
+        "p95_total_viol": 0.001911,
+        "mean_cost_hr": 569.13,
+        "mean_cost_prem_pct": 0.0,
+        "median_wall_ms": 2058.33,
+        "mean_wall_ms": 2234.88
+      },
+      "Abl_NoAnalyticHessian": {
+        "post_safe_pct": 82.5,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.001109836036646386,
+        "max_ac_residual": 0.014733525121325301,
+        "mean_total_viol": 0.009715,
+        "p95_total_viol": 0.053354,
+        "mean_cost_hr": 571.3,
+        "mean_cost_prem_pct": 0.375,
+        "median_wall_ms": 6174.8,
+        "mean_wall_ms": 7390.09
+      },
+      "DC_OPF_ACProj": {
+        "post_safe_pct": 92.5,
+        "safe_and_ac_pct": 92.5,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 1.207255404037518e-14,
+        "max_ac_residual": 2.3874381546525454e-14,
+        "mean_total_viol": 0.003038,
+        "p95_total_viol": 0.002966,
+        "mean_cost_hr": 571.26,
+        "mean_cost_prem_pct": 0.375,
+        "median_wall_ms": 96.86,
+        "mean_wall_ms": 100.89
+      },
+      "SLSQP_ACOPF": {
+        "post_safe_pct": 52.5,
+        "safe_and_ac_pct": 52.5,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 1.146597224371132e-07,
+        "max_ac_residual": 3.4169950768186963e-07,
+        "mean_total_viol": 0.00176,
+        "p95_total_viol": 0.00191,
+        "mean_cost_hr": 569.13,
+        "mean_cost_prem_pct": 0.0,
+        "median_wall_ms": 1732.93,
+        "mean_wall_ms": 2009.25
+      },
+      "Penalty_LBFGSB": {
+        "post_safe_pct": 95.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.034441494676431934,
+        "max_ac_residual": 0.03980715766451719,
+        "mean_total_viol": 0.002755,
+        "p95_total_viol": 0.002031,
+        "mean_cost_hr": 566.2,
+        "mean_cost_prem_pct": -0.424,
+        "median_wall_ms": 7134.7,
+        "mean_wall_ms": 8262.42
+      }
+    },
+    "case39": {
+      "BW_OPF_PRISM": {
+        "post_safe_pct": 70.0,
+        "safe_and_ac_pct": 70.0,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 3.646730928887744e-10,
+        "max_ac_residual": 9.306417858567784e-10,
+        "mean_total_viol": 0.029937,
+        "p95_total_viol": 0.173521,
+        "mean_cost_hr": 42549.39,
+        "mean_cost_prem_pct": 1.064,
+        "median_wall_ms": 2294.32,
+        "mean_wall_ms": 3159.84
+      },
+      "Abl_NoConformalReserve": {
+        "post_safe_pct": 15.0,
+        "safe_and_ac_pct": 15.0,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 1.936761861998093e-11,
+        "max_ac_residual": 9.854521643148928e-10,
+        "mean_total_viol": 0.047222,
+        "p95_total_viol": 0.216193,
+        "mean_cost_hr": 42079.17,
+        "mean_cost_prem_pct": 0.0,
+        "median_wall_ms": 2673.51,
+        "mean_wall_ms": 3079.14
+      },
+      "Abl_NoAnalyticHessian": {
+        "post_safe_pct": 80.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.000784077883531964,
+        "max_ac_residual": 0.040793757860773106,
+        "mean_total_viol": 0.023222,
+        "p95_total_viol": 0.079247,
+        "mean_cost_hr": 42864.05,
+        "mean_cost_prem_pct": 1.775,
+        "median_wall_ms": 5845.83,
+        "mean_wall_ms": 6626.53
+      },
+      "DC_OPF_ACProj": {
+        "post_safe_pct": 70.0,
+        "safe_and_ac_pct": 70.0,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 1.5424856631998161e-13,
+        "max_ac_residual": 3.156544003004643e-13,
+        "mean_total_viol": 0.039629,
+        "p95_total_viol": 0.198287,
+        "mean_cost_hr": 42093.66,
+        "mean_cost_prem_pct": 0.038,
+        "median_wall_ms": 80.56,
+        "mean_wall_ms": 104.64
+      },
+      "SLSQP_ACOPF": {
+        "post_safe_pct": 15.0,
+        "safe_and_ac_pct": 15.0,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 8.304692489247145e-10,
+        "max_ac_residual": 1.511463845194072e-07,
+        "mean_total_viol": 0.047222,
+        "p95_total_viol": 0.216193,
+        "mean_cost_hr": 42079.17,
+        "mean_cost_prem_pct": 0.0,
+        "median_wall_ms": 1768.47,
+        "mean_wall_ms": 2087.02
+      },
+      "Penalty_LBFGSB": {
+        "post_safe_pct": 90.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.0726564746314482,
+        "max_ac_residual": 0.14916038179464502,
+        "mean_total_viol": 0.01328,
+        "p95_total_viol": 0.082124,
+        "mean_cost_hr": 44580.02,
+        "mean_cost_prem_pct": 6.32,
+        "median_wall_ms": 6829.52,
+        "mean_wall_ms": 7944.66
+      }
+    },
+    "case57": {
+      "BW_OPF_PRISM": {
+        "post_safe_pct": 52.5,
+        "safe_and_ac_pct": 52.5,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 5.1465956496521414e-11,
+        "max_ac_residual": 8.256929029393234e-10,
+        "mean_total_viol": 0.04014,
+        "p95_total_viol": 0.184832,
+        "mean_cost_hr": 41612.85,
+        "mean_cost_prem_pct": 0.273,
+        "median_wall_ms": 2502.25,
+        "mean_wall_ms": 3203.84
+      },
+      "Abl_NoConformalReserve": {
+        "post_safe_pct": 2.5,
+        "safe_and_ac_pct": 2.5,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 2.2698176464307387e-11,
+        "max_ac_residual": 7.026849380142863e-10,
+        "mean_total_viol": 0.0624,
+        "p95_total_viol": 0.264597,
+        "mean_cost_hr": 41498.98,
+        "mean_cost_prem_pct": 0.0,
+        "median_wall_ms": 2874.92,
+        "mean_wall_ms": 3276.04
+      },
+      "Abl_NoAnalyticHessian": {
+        "post_safe_pct": 42.5,
+        "safe_and_ac_pct": 5.0,
+        "ac_feas_pct": 7.5,
+        "median_ac_residual": 0.0226110845297067,
+        "max_ac_residual": 0.08921033035737988,
+        "mean_total_viol": 0.017327,
+        "p95_total_viol": 0.094777,
+        "mean_cost_hr": 43391.66,
+        "mean_cost_prem_pct": 4.515,
+        "median_wall_ms": 5408.28,
+        "mean_wall_ms": 6133.07
+      },
+      "DC_OPF_ACProj": {
+        "post_safe_pct": 0.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 1.981770152573502e-14,
+        "max_ac_residual": 4.428494631989636e-14,
+        "mean_total_viol": 0.155971,
+        "p95_total_viol": 0.354366,
+        "mean_cost_hr": 41687.2,
+        "mean_cost_prem_pct": 0.454,
+        "median_wall_ms": 83.11,
+        "mean_wall_ms": 97.85
+      },
+      "SLSQP_ACOPF": {
+        "post_safe_pct": 2.5,
+        "safe_and_ac_pct": 2.5,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 1.5802165261036283e-07,
+        "max_ac_residual": 5.36006856313026e-07,
+        "mean_total_viol": 0.062424,
+        "p95_total_viol": 0.264652,
+        "mean_cost_hr": 41498.98,
+        "mean_cost_prem_pct": 0.0,
+        "median_wall_ms": 1553.38,
+        "mean_wall_ms": 1672.83
+      },
+      "Penalty_LBFGSB": {
+        "post_safe_pct": 0.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.14652538517891536,
+        "max_ac_residual": 0.15268249943218914,
+        "mean_total_viol": 0.166109,
+        "p95_total_viol": 0.47639,
+        "mean_cost_hr": 29416.75,
+        "mean_cost_prem_pct": -29.046,
+        "median_wall_ms": 7036.55,
+        "mean_wall_ms": 8202.23
+      }
+    },
+    "case118": {
+      "BW_OPF_PRISM": {
+        "post_safe_pct": 87.5,
+        "safe_and_ac_pct": 87.5,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 1.1186970794163642e-10,
+        "max_ac_residual": 9.229673414434814e-10,
+        "mean_total_viol": 0.002739,
+        "p95_total_viol": 0.010674,
+        "mean_cost_hr": 129763.89,
+        "mean_cost_prem_pct": 0.089,
+        "median_wall_ms": 4146.66,
+        "mean_wall_ms": 4852.3
+      },
+      "Abl_NoConformalReserve": {
+        "post_safe_pct": 2.5,
+        "safe_and_ac_pct": 2.5,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 6.842632016557104e-11,
+        "max_ac_residual": 9.072457229919451e-10,
+        "mean_total_viol": 0.064555,
+        "p95_total_viol": 0.187314,
+        "mean_cost_hr": 129647.57,
+        "mean_cost_prem_pct": 0.0,
+        "median_wall_ms": 3683.35,
+        "mean_wall_ms": 4730.1
+      },
+      "Abl_NoAnalyticHessian": {
+        "post_safe_pct": 87.5,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.0020960922716885128,
+        "max_ac_residual": 0.012550555032325958,
+        "mean_total_viol": 0.002727,
+        "p95_total_viol": 0.010542,
+        "mean_cost_hr": 129756.51,
+        "mean_cost_prem_pct": 0.083,
+        "median_wall_ms": 5070.26,
+        "mean_wall_ms": 6016.3
+      },
+      "DC_OPF_ACProj": {
+        "post_safe_pct": 5.0,
+        "safe_and_ac_pct": 5.0,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 1.93116941294793e-12,
+        "max_ac_residual": 3.1050727538171996e-12,
+        "mean_total_viol": 0.124784,
+        "p95_total_viol": 0.251957,
+        "mean_cost_hr": 131599.8,
+        "mean_cost_prem_pct": 1.5,
+        "median_wall_ms": 318.96,
+        "mean_wall_ms": 343.58
+      },
+      "SLSQP_ACOPF": {
+        "post_safe_pct": 30.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.0001829153145876672,
+        "max_ac_residual": 0.0009134631586417141,
+        "mean_total_viol": 0.046801,
+        "p95_total_viol": 0.175941,
+        "mean_cost_hr": 129795.49,
+        "mean_cost_prem_pct": 0.114,
+        "median_wall_ms": 3288.28,
+        "mean_wall_ms": 3694.55
+      },
+      "Penalty_LBFGSB": {
+        "post_safe_pct": 7.5,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.16134400039986635,
+        "max_ac_residual": 0.17875851381301683,
+        "mean_total_viol": 0.223718,
+        "p95_total_viol": 0.704648,
+        "mean_cost_hr": 131432.35,
+        "mean_cost_prem_pct": 1.474,
+        "median_wall_ms": 4811.18,
+        "mean_wall_ms": 5432.11
+      }
+    },
+    "case300": {
+      "BW_OPF_PRISM": {
+        "post_safe_pct": 2.5,
+        "safe_and_ac_pct": 2.5,
+        "ac_feas_pct": 97.5,
+        "median_ac_residual": 2.2621776674114358e-10,
+        "max_ac_residual": 0.013464551896093191,
+        "mean_total_viol": 0.33056,
+        "p95_total_viol": 1.280941,
+        "mean_cost_hr": 728121.83,
+        "mean_cost_prem_pct": 0.047,
+        "median_wall_ms": 8057.04,
+        "mean_wall_ms": 8313.72
+      },
+      "Abl_NoConformalReserve": {
+        "post_safe_pct": 0.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 97.5,
+        "median_ac_residual": 2.2621776674114358e-10,
+        "max_ac_residual": 0.013464551896093191,
+        "mean_total_viol": 0.371001,
+        "p95_total_viol": 1.280941,
+        "mean_cost_hr": 727788.11,
+        "mean_cost_prem_pct": 0.0,
+        "median_wall_ms": 8310.5,
+        "mean_wall_ms": 8616.17
+      },
+      "Abl_NoAnalyticHessian": {
+        "post_safe_pct": 2.5,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.16036105800548156,
+        "max_ac_residual": 6.004434280474278,
+        "mean_total_viol": 0.385899,
+        "p95_total_viol": 1.461883,
+        "mean_cost_hr": 731458.77,
+        "mean_cost_prem_pct": 0.508,
+        "median_wall_ms": 7691.26,
+        "mean_wall_ms": 8441.19
+      },
+      "DC_OPF_ACProj": {
+        "post_safe_pct": 0.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 100.0,
+        "median_ac_residual": 1.311967019623017e-12,
+        "max_ac_residual": 1.652900039061933e-12,
+        "mean_total_viol": 0.809018,
+        "p95_total_viol": 2.002319,
+        "mean_cost_hr": 733834.77,
+        "mean_cost_prem_pct": 0.83,
+        "median_wall_ms": 594.41,
+        "mean_wall_ms": 602.77
+      },
+      "SLSQP_ACOPF": {
+        "post_safe_pct": 0.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 0.039375426177983196,
+        "max_ac_residual": 0.26268839191938687,
+        "mean_total_viol": 0.547351,
+        "p95_total_viol": 1.506785,
+        "mean_cost_hr": 729800.5,
+        "mean_cost_prem_pct": 0.276,
+        "median_wall_ms": 18662.73,
+        "mean_wall_ms": 19676.42
+      },
+      "Penalty_LBFGSB": {
+        "post_safe_pct": 0.0,
+        "safe_and_ac_pct": 0.0,
+        "ac_feas_pct": 0.0,
+        "median_ac_residual": 6.2849243753583695,
+        "max_ac_residual": 7.8430194699272455,
+        "mean_total_viol": 1.795404,
+        "p95_total_viol": 5.082103,
+        "mean_cost_hr": 703275.95,
+        "mean_cost_prem_pct": -3.29,
+        "median_wall_ms": 5059.7,
+        "mean_wall_ms": 5139.62
+      }
+    }
+  },
+  "paired_wilcoxon_240_viol": {
+    "Abl_NoConformalReserve": {
+      "W": 133,
+      "T": 102,
+      "L": 5,
+      "mean_delta": -0.023265,
+      "p_two_sided": 5.7293992379801515e-21
+    },
+    "Abl_NoAnalyticHessian": {
+      "W": 42,
+      "T": 153,
+      "L": 45,
+      "mean_delta": -0.005257,
+      "p_two_sided": 0.8093643019860048
+    },
+    "DC_OPF_ACProj": {
+      "W": 128,
+      "T": 98,
+      "L": 14,
+      "mean_delta": -0.120849,
+      "p_two_sided": 7.192816431464426e-23
+    },
+    "SLSQP_ACOPF": {
+      "W": 156,
+      "T": 74,
+      "L": 10,
+      "mean_delta": -0.049702,
+      "p_two_sided": 8.706509878046626e-23
+    },
+    "Penalty_LBFGSB": {
+      "W": 112,
+      "T": 104,
+      "L": 24,
+      "mean_delta": -0.298987,
+      "p_two_sided": 4.077213480496198e-17
+    }
+  },
+  "paired_wilcoxon_240_res": {
+    "Abl_NoConformalReserve": {
+      "W": 92,
+      "T": 46,
+      "L": 102,
+      "p_two_sided": 0.27169970191666015,
+      "speedup_ratio": 0.99
+    },
+    "Abl_NoAnalyticHessian": {
+      "W": 238,
+      "T": 0,
+      "L": 2,
+      "p_two_sided": 4.1692018744964714e-41,
+      "speedup_ratio": 1.68
+    },
+    "DC_OPF_ACProj": {
+      "W": 0,
+      "T": 12,
+      "L": 228,
+      "p_two_sided": 5.3567100109189e-41,
+      "speedup_ratio": 0.05
+    },
+    "SLSQP_ACOPF": {
+      "W": 223,
+      "T": 0,
+      "L": 17,
+      "p_two_sided": 3.647656525993051e-40,
+      "speedup_ratio": 1.23
+    },
+    "Penalty_LBFGSB": {
+      "W": 240,
+      "T": 0,
+      "L": 0,
+      "p_two_sided": 4.015256434384509e-41,
+      "speedup_ratio": 1.76
+    }
+  }
+}

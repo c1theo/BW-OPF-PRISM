@@ -1,0 +1,58 @@
+{
+  "ieee_cases": {
+    "data/ieee_cases/case14.m": {
+      "bytes": 4597,
+      "sha256": "2ffc4e1b734ae6c5e92dbe68b4e36010ed695a4bbcc4d065c74c4fbc39fcf3c1",
+      "nb": 14,
+      "nl": 20,
+      "ng": 5
+    },
+    "data/ieee_cases/case30.m": {
+      "bytes": 4999,
+      "sha256": "3d9030311259b553be85d02336b7e1bcb24ec04775bee6671bdb62d18e4e2137",
+      "nb": 30,
+      "nl": 41,
+      "ng": 6
+    },
+    "data/ieee_cases/case39.m": {
+      "bytes": 9628,
+      "sha256": "440833f998d1d8768c620477dacb6afd4e03f25f394bb0d200524513ad3fdc3c",
+      "nb": 39,
+      "nl": 46,
+      "ng": 10
+    },
+    "data/ieee_cases/case57.m": {
+      "bytes": 13674,
+      "sha256": "2218325a6e8fe6c7b8b28202f523670459268075a6fd41b4959d66f17d47d28b",
+      "nb": 57,
+      "nl": 80,
+      "ng": 7
+    },
+    "data/ieee_cases/case118.m": {
+      "bytes": 33696,
+      "sha256": "bc2e6f22b4b9e776572885ee4b50e4f4ab2ee0c5577e9126e86d906f14c4b5f7",
+      "nb": 118,
+      "nl": 186,
+      "ng": 54
+    },
+    "data/ieee_cases/case300.m": {
+      "bytes": 66034,
+      "sha256": "69a90280e999ef533d94656e0fbc08311f1347c962dd2753ff2005ff5e3f9ac5",
+      "nb": 300,
+      "nl": 411,
+      "ng": 69
+    }
+  },
+  "splits": {
+    "data/opf_240_tasks.npz": {
+      "bytes": 593670,
+      "sha256": "ff627c4f8b53b08f7a0e23acde25d0348046d265534a33270dd243686bc7dd30"
+    },
+    "data/opf_cal_300_tasks.npz": {
+      "bytes": 739142,
+      "sha256": "78305ac1c8f197b2307eeed84cf1350e9224d5a0a57d2df1c02da2e2a1560eba"
+    }
+  },
+  "n_test_tasks": 240,
+  "n_cal_tasks": 300
+}
